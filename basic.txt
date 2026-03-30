@@ -1,0 +1,50 @@
+python(.py)->bytecode(.pyc)->pvm(python virtual machine)->output
+
+high level programing or interpreter language
+🧵 10. Python is Slow? (Reality Check)
+
+Compared to:
+
+C / C++ ❌ slower
+Why?
+Dynamic typing overhead
+Interpreted execution
+Memory management
+
+✅ But Python is fast in:
+Development speed
+Libraries (NumPy uses C internally)
+
+🔒 11. GIL (Global Interpreter Lock)
+
+👉 One of the most important deep concepts
+
+❗ What is GIL?
+
+👉 Only one thread executes at a time
+
+Even on multi-core CPU
+
+Why GIL exists?
+Simplifies memory management
+Avoids race conditions
+⚠️ Impact:
+Multithreading not truly parallel
+✅ Solution:
+Use multiprocessing
+Use C extensions
+
+🔥 1. Why Python? (Real Industry View)
+
+Python is not just a language — it's a multi-domain tool:
+
+💻 DSA / Placements → coding rounds
+🌐 Web Dev → using Django
+🤖 AI/ML → using TensorFlow, PyTorch
+📊 Data Science → using NumPy, Pandas
+
+👉 Big companies using Python:
+
+Google
+Instagram
+Netflix
